@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:10:05.410Z",
+  "generated_at": "2026-12-29T10:43:48.685Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-29T10:10:04.468Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:7": {
+      "kind": "problem",
+      "id": "7",
+      "title": "Matrix Transformation ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/7",
+      "path": "problems/0007-matrix-transformation",
+      "first_solved_at": "2026-12-29T10:43:48.103Z",
+      "last_pushed_at": "2026-12-29T10:43:48.103Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
